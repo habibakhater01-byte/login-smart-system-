@@ -1,0 +1,96 @@
+
+:root {
+    --main-color: #17a2b8;
+    --second-color: #24353f;
+}
+
+body {
+    background-color: var(--second-color);
+    font-family: sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;                
+    justify-content: center;
+    align-items: center;
+}
+
+
+.log {
+    background-color: #1e2f38;   
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    padding: 40px 20px;
+    width: 700px;                
+    text-align: center;
+}
+.text-danger {
+    color: red !important;
+    font-weight: smoth;
+}
+
+
+
+h1, h2, h3 {
+    color: var(--main-color);
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+
+.log input,
+.log button,
+.alert {
+    width: 90% !important;
+}
+
+.form-control {
+    background: transparent;
+    border: 1px solid var(--main-color);
+    color: #fff;
+    border-radius: 6px;
+    padding: 10px;
+    transition: 0.3s;
+    margin-bottom: 13px;
+}
+
+.form-control:focus {
+    border-color: #17A2B8;
+    box-shadow: 0 0 8px #17A2B8;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+
+.log button {
+    color: var(--main-color) !important;
+    border-color: var(--main-color) !important;
+    transition: all 0.3s;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.log button:hover {
+    background-color: var(--main-color) !important;
+    color: #fff !important;
+}
+
+
+.log p {
+    color: #fff;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.log p a {
+    color: var(--main-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.log p a:hover {
+    text-decoration: underline !important;
+}
